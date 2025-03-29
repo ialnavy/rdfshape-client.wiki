@@ -33,9 +33,11 @@ You can access the preliminary version of RDFShape v2 at: [http://rdfshape-v2.sy
 # Steps to deploy
 
 Before deploying the application, please ensure you clean the Docker environment using the following command:
+
 `docker system prune --all --force --volumes`
 
 Make sure the current directory contains a "rdfshape-client" folder with the contents of this repository (you may use the "tsx_cloned" branch), along with a "docker-compose.yml" file. Then, execute the following commands:
+
 `docker build ./rdfshape-client/ -t ialnavy/rdfshape-client; docker compose up -d`
 
 Note that the "docker-compose.yml" file is included in the repository, but it needs to be moved to the parent directory for proper deployment.
