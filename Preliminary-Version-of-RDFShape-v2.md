@@ -1,10 +1,10 @@
 29th March 2025, 8:44 PM
 
-### Introduction
+## Introduction
 
 In response to the ["Use typescript instead of plain javascript" issue](https://github.com/weso/rdfshape-client/issues/3), a preliminary version of RDFShape v2 is currently being developed. This new iteration of RDFShape will utilise React v19 and Material UI, benefiting of TSX language rather than the previously used JavaScript. Additionally, a YAML file is employed to externalise text strings.
 
-### Current Progress
+## Current Progress
 
 At present, the index ("/") and RDF data validation ("/rdfData") views have been created.
 
@@ -22,7 +22,7 @@ RDF data validation view, mobile view:
 
 <img src="https://github.com/user-attachments/assets/8b7c571e-6666-49c0-943c-e09790aecf6f" width="440px"> <img src="https://github.com/user-attachments/assets/58ae4680-f359-44bb-bb7d-583717112756" width="390px">
 
-### What's Next
+## What's Next
 
 This preliminary version will be deployed for testing and feedback from my Master's degree advisor. My next objective is to incorporate the [ShareYASHE functionality](https://digibuo.uniovi.es/dspace/handle/10651/69145), see the code in the [ShareYASHE repository](https://github.com/ialnavy/ShareYASHE). This will require deploying a MongoDB container alongside the RDFShape Client to enable real-time persistence and synchronisation of the CodeMirror editor's content.
 
@@ -30,7 +30,7 @@ This preliminary version will be deployed for testing and feedback from my Maste
 
 You can access the preliminary version of RDFShape v2 at: [http://rdfshape-v2.sytes.net/](http://rdfshape-v2.sytes.net/); please ensure you are connected to the University of Oviedo's VPN.
 
-### Steps to deploy
+## Steps to deploy
 
 Before deploying the application, please ensure you clean the Docker environment using the following command:
 `docker system prune --all --force --volumes`
